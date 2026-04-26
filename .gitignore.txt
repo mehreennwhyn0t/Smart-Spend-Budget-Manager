@@ -1,0 +1,51 @@
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+*.iml
+
+# Android
+android/local.properties
+android/.gradle/
+android/key.properties
+android/app/google-services.json
+
+# iOS
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/.symlinks/
+ios/Pods/
+ios/firebase_app_id_file.json
+
+# Firebase — NEVER upload these
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+lib/firebase_options.dart
+
+# Environment / secrets
+.env
+*.env
+api_keys.dart
+secrets.dart
+
+# Python backend
+backend/__pycache__/
+backend/*.pyc
+backend/venv/
+backend/.env
+backend/smartspend_model.pkl   # large file — share separately
+backend/smartspend_synthetic.csv  # dataset — share separately
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
